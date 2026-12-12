@@ -3,7 +3,7 @@
 
 package:
   name: r-circlize
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3e875b9138763eefaa85599e287c6c1f1399f988522bc2c6270075d2cde5481b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
